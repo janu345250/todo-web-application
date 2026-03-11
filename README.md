@@ -17,6 +17,10 @@ HTML • CSS • JavaScript
 
 Open the `index.html` file in any web browser.
 
+## Live Demo
+
+[Click here to open the website] (https://janu345250.github.io/todo-web-application/)
+
 ## Future Improvements
 
 * Task reminders
