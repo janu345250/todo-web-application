@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Advanced To-Do App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+<h1>Task Manager</h1>
+
+<button id="darkModeToggle">🌙 Dark Mode</button>
+
+<p id="taskCount">0 Tasks</p>
+
+<div class="input-section">
+
+<input type="text" id="taskInput" placeholder="Enter task">
+
+<select id="category">
+<option value="General">General</option>
+<option value="Study">Study</option>
+<option value="Work">Work</option>
+<option value="Personal">Personal</option>
+</select>
+
+<input type="date" id="dueDate">
+
+<button onclick="addTask()">Add</button>
+
+</div>
+
+<ul id="taskList"></ul>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
